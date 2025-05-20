@@ -1,0 +1,14 @@
+*{
+padding: 0;
+box-sizing: border-box;}
+#top-navbar .nav-link{color: white;
+font-weight: bold;
+font-size: smaller;
+}
+#second-navbar .nav-link{color: white;
+font-size: smaller;
+}
+#inputgrpmaxmin{width: 100%;
+    max-width:200px;
+    padding: 0.5rem;
+    box-sizing: border-box;}
