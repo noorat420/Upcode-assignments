@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kiebot Layout</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: "Segoe UI", sans-serif;
+        padding: 0;
+        height: 100%;
+        background: linear-gradient(to bottom, #1e2560 70%, #f5f8fc 30%);
+      }
+      /* header */
+
+      header {
+        background-color: #1e2560;
+        color: white;
+        position: fixed;
+        z-index: 4;
+      }
+      .navbar {
+        max-width: 100vw;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        margin: 0 auto;
+      }
+      .navbar .logo img {
+        height: 80px;
+        margin-left: 60px;
+      }
+      .navbar .logo {
+        display: inline-block;
+        width: 50vw;
+      }
+
+      .navbar ul {
+        display: flex;
+        gap: 20px;
+        list-style: none;
+        flex-basis: 40%;
+      }
+
+      .navbar ul li {
+        color: white;
+        font-weight: 500;
+      }
+
+      .navbar .button-click {
+        background-color: white;
+        color: #1e2560;
+        padding: 10px 20px 10px;
+        border-radius: 5px;
+        font-weight: 500;
+        flex-basis: 10%;
+        margin-right: 50px;
+        border: none;
+      }
+
+      /* content */
+
+      .content {
+        background-color: #1e2560;
+        color: white;
+        margin: 0;
+        max-width: 100vw;
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+        padding-top: 100px;
+        height: 60vh;
+      }
+
+      .textarea,
+      .imagearea {
+        display: inline-block;
+        margin: 0;
+        flex-basis: 50%;
+      }
+
+      .textarea {
+        width: 70%;
+        margin-bottom: 300px;
+        margin: 20px;
+      }
+
+      .textarea h1 {
+        font-size: 3rem;
+        font-weight: 700;
+        margin-bottom: 20px;
+        text-align: start;
+      }
+      .textarea p {
+        font-size: 1.1rem;
+        margin-bottom: 20px;
+        line-height: 2;
+      }
+      .textarea .button-click {
+        background-color: white;
+        color: #1e2560;
+        padding: 10px 30px 10px;
+        border-radius: 4px;
+        border: none;
+      }
+      .imagearea {
+        width: 30%;
+        text-align: center;
+        flex-basis: 60%;
+        align-items: flex-start;
+      }
+
+      .imagearea .robot img {
+        width: 70%;
+        transform: translateY(-70px);
+        z-index: 2;
+        position: relative;
+        width: 380px;
+        height: auto;
+      }
+
+      .imagearea .clipart .position1 img {
+        width: 70px;
+        z-index: 3;
+        position: relative;
+        left: 200px;
+        bottom: 350px;
+      }
+      .imagearea .clipart .position2 img {
+        width: 70px;
+        z-index: 3;
+        position: relative;
+        right: 200px;
+        bottom: 300px;
+      }
+
+      .imagearea .clipart .position3 img {
+        width: 70px;
+        z-index: 3;
+        position: relative;
+        right: 230px;
+        bottom: 650px;
+      }
+
+      /* middle bar */
+
+      .middle-bar {
+        display: flex;
+        background-color: white;
+        justify-content: space-between;
+        width: 1150px;
+        margin-top: 150px;
+        margin-left: 50px;
+        margin-bottom: 0;
+        border-radius: 5px;
+        position: relative;
+        z-index: 2;
+      }
+
+      .middle-bar .box {
+        flex: 1;
+        box-shadow: 0 4px 10px grey;
+        color: #1e2560;
+        gap: 5px;
+        text-align: center;
+        height: fit-content;
+      }
+
+      .middle-bar .box p {
+        font-weight: 500;
+        padding: 0;
+        margin-top: 0%;
+      }
+      .middle-bar .box h2 {
+        font-size: xx-large;
+        padding: 0%;
+        margin-bottom: 0%;
+        margin-top: 2px;
+      }
+
+      /* footer */
+      .footer {
+        background-color: #f5f8fc;
+        text-align: center;
+        min-height: 20vh;
+        text-align: center;
+        margin-top: 0%;
+      }
+      .footer p {
+        color: darkslategrey;
+        line-height: 2;
+        padding: 0 100px 0;
+        font-size: medium;
+      }
+
+      .footer h1 {
+        font-weight: 700;
+        padding: 2px 50px 2px;
+        color: darkslategrey;
+        font-size: 2.5em;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- header -->
+
+    <header>
+      <div class="navbar">
+        <div class="logo">
+          <img
+            src="https://kiebot.com/wp-content/uploads/2023/10/white-logo.png"
+          />
+        </div>
+        <ul>
+          <li>SERVICES</li>
+          <li>PORTFOLIO</li>
+          <li>INSIGHTS</li>
+          <li>CAREERS</li>
+          <li>COMPANY</li>
+        </ul>
+        <button class="button-click"><b>Contact</b></button>
+      </div>
+    </header>
+
+    <!-- content -->
+
+    <section class="content">
+      <div class="textarea">
+        <h1>
+          Agile Expert for Quality,<br />
+          Rapid, and Economical<br />
+          Software Solutions<br />
+        </h1>
+        <p>
+          Our team excels in Node.js, NestJS, React, Next.js, Python, Java,
+          Laravel, Android, iOS, React Native, Flutter, and more. Seamlessly
+          integrate our experts in to your projects for exceptional results.
+        </p>
+        <button class="button-click"><b>CALL NOW</b></button>
+      </div>
+
+      <div class="imagearea">
+        <div class="robot">
+          <img
+            src="https://kiebot.com/wp-content/uploads/2023/10/wepik-export-20231012061401CR7x-1024x1536.png
+            "
+            alt="robot"
+          />
+        </div>
+
+        <div class="clipart">
+          <div class="position1">
+            <img
+              src="https://kiebot.com/wp-content/uploads/2023/10/Group-37328.png"
+            />
+          </div>
+          <div class="position2">
+            <img
+              src="https://kiebot.com/wp-content/uploads/2023/10/Group-3.svg"
+            />
+          </div>
+          <div class="position3">
+            <img
+              src="https://kiebot.com/wp-content/uploads/2023/10/Group-37326.svg"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- middlebar -->
+
+    <section class="middle-bar">
+      <div class="box">
+        <h2>4+</h2>
+        <p>Years</p>
+      </div>
+      <div class="box">
+        <h2>33+</h2>
+        <p>Clients</p>
+      </div>
+      <div class="box">
+        <h2>45+</h2>
+        <p>Projects</p>
+      </div>
+      <div class="box">
+        <h2>50+</h2>
+        <p>Engineers</p>
+      </div>
+    </section>
+
+    <!-- footer -->
+    <section class="footer">
+      <h1>Our Services</h1>
+      <p>
+        At Kiebot, we're dedicated to delivering excellence in a wide range of
+        services to meet your unique needs. Explore our comprehensive offerings
+        and discover Kiebot’s approach, which sets us apart in the context of
+        each service.
+      </p>
+    </section>
+  </body>
+</html>
