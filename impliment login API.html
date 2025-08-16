@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   username: <input id="username" style="margin-bottom: 5px;" type="text"><br>
+   password: <input id="password" type="password"><br>
+  <label style="color: red;" id="errormessage"></label><br>
+  <button onclick="login()">Submit</button> 
+  
+    <script>
+         async function login() {
+      var userdata = {
+        username: document.getElementById("username").value,
+        password: document.getElementById("password").value
+      };
+
+      var response = await fetch('https://dummyjson.com/auth/login', {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(userdata),
+      });
+
+      var data = await response.json();
+      console.log("response:" ,data)
+      localStorage.setItem("authtoken",data.accessToken)
+      var token = data.accessToken
+      console.log("token:",token)
+    }
+
+
+       
+    
+    </script>
+    
+</body>
+</html>
