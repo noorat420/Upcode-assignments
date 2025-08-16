@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product List</title>
+    <style>
+        *{
+            margin: 0%;
+            padding: 0%;
+            box-sizing: border-box;
+            font-family: 'Times New Roman', Times, serif;
+
+        }
+        body{background-color: #ccc;}
+        h1{margin: 10px;
+        text-align: center;
+    font-style: oblique;}
+       #productcontainer{
+        display: flex;
+        flex-wrap: wrap ;
+        justify-content: center;
+        align-items: flex-start;
+
+       }
+        .product-card {
+            border: 1px solid #ccc;
+            box-shadow: 5px 5px 5px gray;
+            text-align:center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-around;
+            width: 300px;
+            margin:10px;
+            height: 600px;
+            background-color: white;
+            border-radius: 5px;
+            padding:2px
+           
+        }
+        .product-card img {
+            width: 200px;
+            height: 200px;
+            border-radius: 5px;
+            padding: 2px;
+        }
+        .product-card h2{color:green;
+        font-weight: 600;
+        padding: 5px 5px;
+    }
+        .product-card h3{color:black;
+            padding: 5px 5px;}
+            .product-card .rate{color: yellow;
+            }
+         .product-card p{
+                padding: 5px 5px;
+               font-size: small;
+               
+            }
+            
+       .product-card .category{color: blue;}
+
+    </style>
+</head>
+<body>
+    <h1>Product List</h1>
+    <div id="productcontainer"></div>
+
+    <script>
+    async function getallproducts(){
+        var response = await fetch("https://fakestoreapi.com/products",{
+          method:'GET'}
+        );
+        console.log("response:",response);
+        
+        var products = await response.json();
+        console.log("products;",products);
+        var productlist = document.getElementById("productcontainer");
+        var productCards = "";
+
+        for (var product of products) {
+            productCards = productCards +
+                '<div class="product-card">' +
+                   '<img src="' + product.image + '" />'+
+                    '<h3>' + product.title + '</h3>' +
+                    '<h2>' + product.price + '</h2>' +
+                    '<p>' + product.description + '</p>' +
+                    '<h4 class="category">' + product.category +'</h4>'+
+                    '<h4 class="rate">' + product.rating.rate+ '</h4>' +
+                    '<h5>' + product.rating.count +'</h5>' +
+                '</div>'
+        }
+
+        productlist.innerHTML = productCards;
+    }
+    getallproducts()
+    </script>
+    
+</body>
+</html>
