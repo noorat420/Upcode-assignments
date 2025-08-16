@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registraion</title>
+    <style>
+        body{background-color:#ccedcc;
+        box-sizing:border-box}
+       
+        h2{margin: 10px;
+        padding: 10px;
+       margin-left: 15vw;}
+
+
+
+       .column2 input[type="text"],input[type="password"],input[type="number"]{
+        width: 30vw;
+        padding: 5px;
+    margin: 5px;
+   border-radius: 6px;
+border:1px solid black;
+}
+
+
+     .column1{padding: 5px 10px;
+        margin: 5px 10px;
+       
+       text-align: right;}
+
+       .genderbox,.resumebox,.checkbox-box{
+        background-color: white;
+        border: 1px solid black;
+        border-radius: 6px;
+        
+        
+    }
+
+    .genderbox{margin-left: 10px;
+    margin-right: 10px;}
+
+    .submit,.clear{padding: 10px 30px;
+    margin: 10px;
+   
+border: 1px solid black;
+border-radius: 8px;
+background-color: #5f5fb3;
+text-decoration:solid;
+font-weight:700
+}
+.submit{margin-left: 15vw;}
+
+
+
+   
+      </style>
+      
+</head>
+<body>
+    <form>
+        <h2>Employee Registration Form</h2>
+        <table>
+            <tr>
+                <td class="column1">Full Name</td>
+                <td class="column2"><input type="text"></td>
+            </tr>
+            <tr>
+                <td class="column1">Email</td>
+                <td class="column2"><input type="text"></td>
+            </tr>
+            <tr>
+                <td class="column1">Password</td>
+                <td class="column2"><input type="password"></td>
+            </tr>
+            <tr>
+                <td class="column1">Confirm Password</td>
+                <td class="column2"><input type="password"></td>
+            </tr>
+            <tr>
+                <td class="column1">Gender</td>
+                <td class=" genderbox">Male<input type="radio" id="male" name="gender" value="male"/>Female<input type="radio" id="female" name="gender" value="female"/></td>
+               
+            </tr>
+            <tr>
+                <td class="column1">DOB</td>
+                <td class="column2"><input type="text"></td>
+            </tr>
+            <tr>
+                <td class="column1">Mobile</td>
+                <td class="column2"><input type="number"></td>
+            </tr>
+            <tr>
+                <td class="column1">Resume</td>
+                <td class="resumebox"><input type="file" placeholder="No file chosen"></td>
+            </tr>
+            <tr>
+                <td class="column1">Physically Challenged</td>
+                <td class="checkbox-box"><input type="checkbox" placeholder="check if physically challenged"></td>
+            </tr>
+
+            <tr>
+                <td class="column1">Country</td>
+                <td class="column2"><input type="text"></td>
+            </tr>
+            <tr>
+                <td class="column1">City</td>
+                <td class="column2"><input type="text"></td>
+            </tr>
+            <tr>
+                <td class="column1">Address</td>
+                <td class="column2"><input type="text"></td>
+            </tr>
+             
+
+        </table>
+    </form>
+    <button class="submit">Submit</button>
+    <button class="clear">Clear</button>
+        
+
+</body>
+
+
+</html>
